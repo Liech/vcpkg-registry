@@ -8,8 +8,8 @@ else()
     vcpkg_from_github(
         OUT_SOURCE_PATH SOURCE_PATH
         REPO Liech/Vulcant
-        REF "8c4e90f6adbda748d6822e5df4ad867108e29107"
-        SHA512 bd8ad8b6b54363b2cc8a21192ccfd79cd0b95fffd97935bde09c905738d220679b3cf6dc1d171a7f8c86d29252c202087ab39817aea046a6d528ab5054062ba3
+        REF "9900bb6ae98c3a3e3fcf6e19c8d6dc11d2fc384b"
+        SHA512 ee2c5e02cebdd0fb28206b0ad8904249bed9f1172927cc86228bffad9775183039360d01ddbbb92a30684c69592b1aadbcaaab4ca69415bb75433c4eec218d5f
         HEAD_REF main
     )
 endif()
@@ -35,5 +35,9 @@ vcpkg_cmake_config_fixup(PACKAGE_NAME Vulcant)
 file(REMOVE_RECURSE "${CURRENT_PACKAGES_DIR}/debug/include")
 
 vcpkg_copy_pdbs()
+
+if("toolkit" IN_LIST FEATURES)
+    file(COPY "${SOURCE_PATH}/VulcantToolkit/Shaders/ShaderLibrary" DESTINATION "${CURRENT_PACKAGES_DIR}/share/${PORT}")
+endif()
 
 file(INSTALL "${SOURCE_PATH}/LICENSE" DESTINATION "${CURRENT_PACKAGES_DIR}/share/${PORT}" RENAME copyright)
