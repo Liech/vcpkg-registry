@@ -1,6 +1,7 @@
 {
   "name": "polyglot",
   "version": "1.0.0",
+  "port-version": 1,
   "description": "Single API for Python and Lua scripting",
   "homepage": "https://github.com/Liech/Polyglot",
   "license": "MIT",

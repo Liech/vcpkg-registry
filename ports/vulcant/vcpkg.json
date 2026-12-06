@@ -1,7 +1,7 @@
 {
   "name": "vulcant",
   "version": "0.0.1",
-  "port-version": 4,
+  "port-version": 5,
   "description": "Vulkan rendering and compute abstraction library",
   "homepage": "https://github.com/Liech/Vulcant",
   "license": "MIT",
@@ -14,6 +14,7 @@
     "vulkan",
     "shaderc",
     "spirv-reflect",
+    "shader-slang",
     "glfw3",
     {
       "name": "imgui",
@@ -28,10 +29,7 @@
   ],
   "features": {
     "toolkit": {
-      "description": "High-level rendering toolkit with scene data, camera, and mesh renderers",
-      "dependencies": [
-        "shader-slang"
-      ]
+      "description": "High-level rendering toolkit with scene data, camera, and mesh renderers"
     }
   }
 }

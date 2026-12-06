@@ -6,8 +6,8 @@ else()
     vcpkg_from_github(
         OUT_SOURCE_PATH SOURCE_PATH
         REPO Liech/CADacomb
-        REF "0.0.1"
-        SHA512 0
+        REF "7dca2e86ae466253b2863e8f636e8632fed31e6d"
+        SHA512 a7e46f481ba93d9a86cef898f9e7f2c715f903a7127268334899648dbf0101a94ee04d1802ea320c29f4e3647de0ae301349de9cc34014d35dbb21ba4954ba7c
         HEAD_REF main
     )
 endif()

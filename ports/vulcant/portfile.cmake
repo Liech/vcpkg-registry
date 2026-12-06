@@ -8,8 +8,8 @@ else()
     vcpkg_from_github(
         OUT_SOURCE_PATH SOURCE_PATH
         REPO Liech/Vulcant
-        REF "757aa8b0842a98f296ddc21951ccea8fad7360c6"
-        SHA512 0
+        REF "8c4e90f6adbda748d6822e5df4ad867108e29107"
+        SHA512 bd8ad8b6b54363b2cc8a21192ccfd79cd0b95fffd97935bde09c905738d220679b3cf6dc1d171a7f8c86d29252c202087ab39817aea046a6d528ab5054062ba3
         HEAD_REF main
     )
 endif()
