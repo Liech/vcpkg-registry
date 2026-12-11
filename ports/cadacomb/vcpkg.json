@@ -14,7 +14,8 @@
     "smlib",
     "joltphysics",
     "ufbx",
-    "polyglot"
+    "polyglot",
+    "miniz"
   ],
   "features": {
     "render": {
