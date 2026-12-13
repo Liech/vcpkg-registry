@@ -1,0 +1,7 @@
+{
+  "name": "opengametools",
+  "version": "0.0.2",
+  "description": "Single-header C++ MagicaVoxel .vox reader/writer (ogt_vox.h) and voxel meshifier from jpaver/opengametools",
+  "homepage": "https://github.com/jpaver/opengametools",
+  "license": "MIT"
+}
