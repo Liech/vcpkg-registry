@@ -18,7 +18,7 @@ vcpkg_cmake_configure(
 
 vcpkg_cmake_install()
 
-vcpkg_cmake_config_fixup(PACKAGE_NAME Polyglot)
+vcpkg_cmake_config_fixup(PACKAGE_NAME Polyglot CONFIG_PATH share/polyglot)
 
 file(REMOVE_RECURSE "${CURRENT_PACKAGES_DIR}/debug/include")
 
