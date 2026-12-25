@@ -1,32 +1,32 @@
 {
   "default": {
-    "vulcant": {
+    "cadacomb": {
       "baseline": "0.0.1",
-      "port-version": 6
+      "port-version": 2
+    },
+    "opengametools": {
+      "baseline": "0.0.2",
+      "port-version": 0
     },
     "polyglot": {
       "baseline": "1.0.0",
-      "port-version": 3
-    },
-    "cadacomb": {
-      "baseline": "0.0.1",
-      "port-version": 1
+      "port-version": 4
     },
     "smlib": {
       "baseline": "0.1.0",
-      "port-version": 0
-    },
-    "ufbx": {
-      "baseline": "0.23.1",
       "port-version": 0
     },
     "stl-reader-modified": {
       "baseline": "1.0.0",
       "port-version": 0
     },
-    "opengametools": {
-      "baseline": "0.0.2",
+    "ufbx": {
+      "baseline": "0.23.1",
       "port-version": 0
+    },
+    "vulcant": {
+      "baseline": "0.0.1",
+      "port-version": 7
     }
   }
 }
