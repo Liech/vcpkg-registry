@@ -4,8 +4,8 @@ else()
     vcpkg_from_github(
         OUT_SOURCE_PATH SOURCE_PATH
         REPO Liech/Polyglot
-        REF "2e505d38da3a06e65614cacb25e8e499adbdf622"
-        SHA512 d26e4dae6fb4b94b074fd66acbdee60de5981bf403cff94b50dc85dd583e79f0a7c38f597b50938e2ac118c59c5c333e3d2f1d63f578650ffe32699c0feb9c6b
+        REF "6d1befd49ec48be2111d121b35a06259c25b59d8"
+        SHA512 3ff7d9f8c7273d8295114d932ff9512ecbbd72806eef5f8a3edb3712857f6b00e669b75a32aa329ec3743ce5ecefd18107ecc19a75781a039ff0a3cb5f8f70d5
         HEAD_REF main
     )
 endif()
@@ -21,6 +21,7 @@ vcpkg_cmake_install()
 vcpkg_cmake_config_fixup(PACKAGE_NAME Polyglot CONFIG_PATH share/polyglot)
 
 file(REMOVE_RECURSE "${CURRENT_PACKAGES_DIR}/debug/include")
+file(REMOVE_RECURSE "${CURRENT_PACKAGES_DIR}/debug/share")
 
 vcpkg_copy_pdbs()
 

@@ -1,21 +1,21 @@
 {
   "name": "cadacomb",
   "version": "0.0.1",
-  "port-version": 1,
+  "port-version": 2,
   "description": "Spatial data structures and CAD engine with optional rendering helper",
   "homepage": "https://github.com/Liech/CADacomb",
   "license": "MIT",
   "dependencies": [
-    "vcpkg-cmake",
-    "vcpkg-cmake-config",
     "glm",
-    "stb",
-    "nlohmann-json",
-    "smlib",
     "joltphysics",
-    "ufbx",
+    "miniz",
+    "nlohmann-json",
     "polyglot",
-    "miniz"
+    "smlib",
+    "stb",
+    "ufbx",
+    "vcpkg-cmake",
+    "vcpkg-cmake-config"
   ],
   "features": {
     "render": {
