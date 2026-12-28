@@ -18,7 +18,16 @@ vcpkg_cmake_configure(
 
 vcpkg_cmake_install()
 
-vcpkg_cmake_config_fixup(PACKAGE_NAME Polyglot CONFIG_PATH share/polyglot)
+# Avoid vcpkg_cmake_config_fixup deleting itself on case-insensitive filesystems (Windows)
+# when CONFIG_PATH ("share/polyglot") differs only in case from "share/Polyglot".
+if(EXISTS "${CURRENT_PACKAGES_DIR}/share/polyglot")
+    file(RENAME "${CURRENT_PACKAGES_DIR}/share/polyglot" "${CURRENT_PACKAGES_DIR}/share/polyglot_config_tmp")
+endif()
+if(EXISTS "${CURRENT_PACKAGES_DIR}/debug/share/polyglot")
+    file(RENAME "${CURRENT_PACKAGES_DIR}/debug/share/polyglot" "${CURRENT_PACKAGES_DIR}/debug/share/polyglot_config_tmp")
+endif()
+
+vcpkg_cmake_config_fixup(PACKAGE_NAME Polyglot CONFIG_PATH share/polyglot_config_tmp)
 
 file(REMOVE_RECURSE "${CURRENT_PACKAGES_DIR}/debug/include")
 file(REMOVE_RECURSE "${CURRENT_PACKAGES_DIR}/debug/share")
