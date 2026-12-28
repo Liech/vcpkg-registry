@@ -8,8 +8,8 @@ else()
     vcpkg_from_github(
         OUT_SOURCE_PATH SOURCE_PATH
         REPO Liech/Vulcant
-        REF "aa297a65d3ea6c0598f939317432e0f4f9ed954e"
-        SHA512 e0198fca936edd08f1003fcad2f66d71d473b0e28cc8eff833aad97408e4aa802af7667429404b0c6d973079e68cddd92b6497d6c32bef138487757441ecb9b1
+        REF "c5024090a6e7ef2c631786597c3b31b7e73ea235"
+        SHA512 f48f445ad452907ab68dbd0e12e1fbc731f490981a4901cf226b38fc45b3aedca225526e4127d8eec1f16273129b17c0d0f86d1ac7e42f688a0d66fca8b0b441
         HEAD_REF main
     )
 endif()
@@ -30,7 +30,7 @@ vcpkg_cmake_configure(
 
 vcpkg_cmake_install()
 
-vcpkg_cmake_config_fixup(PACKAGE_NAME Vulcant CONFIG_PATH share/vulcant)
+vcpkg_cmake_config_fixup(PACKAGE_NAME Vulcant)
 
 file(REMOVE_RECURSE "${CURRENT_PACKAGES_DIR}/debug/include")
 
