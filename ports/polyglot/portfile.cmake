@@ -4,8 +4,8 @@ else()
     vcpkg_from_github(
         OUT_SOURCE_PATH SOURCE_PATH
         REPO Liech/Polyglot
-        REF "399f85ff0729994dc72d742563a49ed3a50d8b0e"
-        SHA512 7afe28ac20b8c35a8c0ea665783bc1f2b72480ef7cb3819fb17eddc5c4854c4980230f4344957a10b720dee5d9a8a66df142c78cf0f52241c27ef22d7c06b142
+        REF "800a383f0ec1a45e56c8a86609a54fc790c64389"
+        SHA512 1d77800d588442d47ab9629afde92d32bdc0fb84ef4210ab5325c14941bf873247fe8ac1760946b49e2b8b17cb2ba0be7bbda3b510652cdc9bafc6b45bc4820e
         HEAD_REF main
     )
 endif()
